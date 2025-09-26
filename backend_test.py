@@ -385,7 +385,12 @@ class BMSPayflowAPITester:
                 return False
         
         # Test shop setup
-        if not self.test_get_my_shop():
+        shop_exists = self.test_get_my_shop()
+        if not shop_exists:
+            print("❌ Failed to check shop status. Cannot continue tests.")
+            return False
+            
+        if not self.shop_id:
             print("\n⚠️  No existing shop found, creating new shop...")
             if not self.test_shop_creation():
                 print("❌ Shop creation failed. Cannot continue tests.")
