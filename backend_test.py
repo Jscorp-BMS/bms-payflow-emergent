@@ -164,10 +164,15 @@ class BMSPayflowAPITester:
             200
         )
         
-        if success and response and 'id' in response:
-            self.shop_id = response['id']
-            return True
-        return success
+        if success:
+            if response and 'id' in response:
+                self.shop_id = response['id']
+                print(f"   Found existing shop: {self.shop_id}")
+                return True
+            else:
+                print("   No shop found for user")
+                return True  # This is valid - user just doesn't have a shop yet
+        return False
 
     def test_dashboard_stats(self):
         """Test dashboard stats endpoint"""
