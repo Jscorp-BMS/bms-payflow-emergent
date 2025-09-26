@@ -1,0 +1,74 @@
+{
+  "timestamp": "2025-09-26T13:37:19.876961",
+  "total_tests": 11,
+  "passed_tests": 2,
+  "success_rate": 18.181818181818183,
+  "test_results": [
+    {
+      "test_name": "User Registration",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:19.460301"
+    },
+    {
+      "test_name": "Get My Shop",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:19.500037"
+    },
+    {
+      "test_name": "Dashboard Stats",
+      "success": false,
+      "details": "Status 400: {'detail': 'User has no shop'}",
+      "timestamp": "2025-09-26T13:37:19.540329"
+    },
+    {
+      "test_name": "Create Product",
+      "success": false,
+      "details": "Status 400: {'detail': 'User has no shop'}",
+      "timestamp": "2025-09-26T13:37:19.581862"
+    },
+    {
+      "test_name": "Get Products",
+      "success": false,
+      "details": "Status 400: {'detail': 'User has no shop'}",
+      "timestamp": "2025-09-26T13:37:19.624301"
+    },
+    {
+      "test_name": "Create Service",
+      "success": false,
+      "details": "Status 400: {'detail': 'User has no shop'}",
+      "timestamp": "2025-09-26T13:37:19.663157"
+    },
+    {
+      "test_name": "Get Services",
+      "success": false,
+      "details": "Status 400: {'detail': 'User has no shop'}",
+      "timestamp": "2025-09-26T13:37:19.701567"
+    },
+    {
+      "test_name": "Create Customer",
+      "success": false,
+      "details": "Status 400: {'detail': 'User has no shop'}",
+      "timestamp": "2025-09-26T13:37:19.739679"
+    },
+    {
+      "test_name": "Get Customers",
+      "success": false,
+      "details": "Status 400: {'detail': 'User has no shop'}",
+      "timestamp": "2025-09-26T13:37:19.776736"
+    },
+    {
+      "test_name": "Create Customer for Invoice",
+      "success": false,
+      "details": "Status 400: {'detail': 'User has no shop'}",
+      "timestamp": "2025-09-26T13:37:19.838965"
+    },
+    {
+      "test_name": "AI Chat",
+      "success": false,
+      "details": "Status 400: {'detail': 'User has no shop'}",
+      "timestamp": "2025-09-26T13:37:19.876239"
+    }
+  ]
+}
