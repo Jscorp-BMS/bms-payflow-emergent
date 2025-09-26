@@ -1,74 +1,98 @@
 {
-  "timestamp": "2025-09-26T13:37:19.876961",
-  "total_tests": 11,
-  "passed_tests": 2,
-  "success_rate": 18.181818181818183,
+  "timestamp": "2025-09-26T13:37:50.812862",
+  "total_tests": 15,
+  "passed_tests": 15,
+  "success_rate": 100.0,
   "test_results": [
     {
       "test_name": "User Registration",
       "success": true,
       "details": "",
-      "timestamp": "2025-09-26T13:37:19.460301"
+      "timestamp": "2025-09-26T13:37:49.127817"
     },
     {
       "test_name": "Get My Shop",
       "success": true,
       "details": "",
-      "timestamp": "2025-09-26T13:37:19.500037"
+      "timestamp": "2025-09-26T13:37:49.164810"
+    },
+    {
+      "test_name": "Shop Creation",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:49.246467"
     },
     {
       "test_name": "Dashboard Stats",
-      "success": false,
-      "details": "Status 400: {'detail': 'User has no shop'}",
-      "timestamp": "2025-09-26T13:37:19.540329"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:49.286127"
+    },
+    {
+      "test_name": "Dashboard Stats Structure",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:49.286601"
     },
     {
       "test_name": "Create Product",
-      "success": false,
-      "details": "Status 400: {'detail': 'User has no shop'}",
-      "timestamp": "2025-09-26T13:37:19.581862"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:49.349514"
     },
     {
       "test_name": "Get Products",
-      "success": false,
-      "details": "Status 400: {'detail': 'User has no shop'}",
-      "timestamp": "2025-09-26T13:37:19.624301"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:49.385700"
     },
     {
       "test_name": "Create Service",
-      "success": false,
-      "details": "Status 400: {'detail': 'User has no shop'}",
-      "timestamp": "2025-09-26T13:37:19.663157"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:49.449803"
     },
     {
       "test_name": "Get Services",
-      "success": false,
-      "details": "Status 400: {'detail': 'User has no shop'}",
-      "timestamp": "2025-09-26T13:37:19.701567"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:49.484129"
     },
     {
       "test_name": "Create Customer",
-      "success": false,
-      "details": "Status 400: {'detail': 'User has no shop'}",
-      "timestamp": "2025-09-26T13:37:19.739679"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:49.552972"
     },
     {
       "test_name": "Get Customers",
-      "success": false,
-      "details": "Status 400: {'detail': 'User has no shop'}",
-      "timestamp": "2025-09-26T13:37:19.776736"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:49.589028"
     },
     {
       "test_name": "Create Customer for Invoice",
-      "success": false,
-      "details": "Status 400: {'detail': 'User has no shop'}",
-      "timestamp": "2025-09-26T13:37:19.838965"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:49.629629"
+    },
+    {
+      "test_name": "Create Invoice",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:49.694460"
+    },
+    {
+      "test_name": "Get Invoices",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:49.731902"
     },
     {
       "test_name": "AI Chat",
-      "success": false,
-      "details": "Status 400: {'detail': 'User has no shop'}",
-      "timestamp": "2025-09-26T13:37:19.876239"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-09-26T13:37:50.811972"
     }
   ]
 }
